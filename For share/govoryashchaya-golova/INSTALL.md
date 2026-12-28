@@ -40,7 +40,7 @@ zsh ~/.claude/skills/govoryashchaya-golova/scripts/engine/doctor.sh
 ## Шаг 4. Программы
 Ставь только то, что отмечено `✗` и одобрено.
 
-**Homebrew** — делает пользователь в Терминале (нужен пароль от Mac). Дай ему команду:
+**Homebrew** — только если doctor показал `✗` у Homebrew. Делает пользователь в Терминале: установщик один раз спросит пароль от Mac (нужна учётная запись администратора; пароль вводится в Терминале, в чат его не проси). Homebrew уже стоит — пароль не нужен, этот пункт пропусти. Дай ему команду:
 ```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
