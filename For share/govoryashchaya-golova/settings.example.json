@@ -1,0 +1,8 @@
+{
+  "avatar_id": "<look_id из twin_create.py или кабинета HeyGen>",
+  "voice_id": "<voice_id двойника>",
+  "engine": "avatar_iii",
+  "niche": "о чём блог: например, ИИ и продуктовая разработка",
+  "taboo": ["работодатель и проекты под NDA", "семья"],
+  "montage": {}
+}
